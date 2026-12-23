@@ -1,1 +1,5 @@
-<resources><string name="app_name">WallpaperHub</string></resources>
+<resources>
+    <string name="app_name">WallpaperHub</string>
+    <!-- TODO: replace with the Web client ID from Firebase (google-services.json: client_type 3) -->
+    <string name="default_web_client_id">844433543047-c75qe07ui3add0lelicttjinthpnipnn.apps.googleusercontent.com</string>
+</resources>
